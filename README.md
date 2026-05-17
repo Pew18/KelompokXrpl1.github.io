@@ -21,19 +21,6 @@ Website tiket konser berbasis Python Flask dengan sistem:
 ✅ Responsive Design  
 ✅ Status pembayaran berhasil/gagal  
 
----
-
-# 🖥️ Teknologi
-
-- Python
-- Flask
-- HTML
-- CSS
-
----
-
-# 📦 Install
-
 Clone repository:
 
 ```bash
